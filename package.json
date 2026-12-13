@@ -1,0 +1,17 @@
+{
+  "name": "zevectra-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/lifecycle.js"
+  },
+  "dependencies": {
+    "zevectra-sdk": "git+https://github.com/tryzevectradevs/zevectra-sdk.git#c60cba01185d8fb6291e84389eef26b50f406859",
+    "zevectra-api": "git+https://github.com/tryzevectradevs/zevectra-api.git#e08c29b4a2274474e34116918a8b171935662981"
+  }
+}
