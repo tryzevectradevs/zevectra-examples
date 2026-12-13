@@ -11,7 +11,7 @@
     "start": "node src/lifecycle.js"
   },
   "dependencies": {
-    "zevectra-sdk": "git+https://github.com/tryzevectradevs/zevectra-sdk.git#c60cba01185d8fb6291e84389eef26b50f406859",
-    "zevectra-api": "git+https://github.com/tryzevectradevs/zevectra-api.git#e08c29b4a2274474e34116918a8b171935662981"
+    "zevectra-sdk": "git+https://github.com/tryzevectradevs/zevectra-sdk.git#64bdb4e48397c31ee220b0140abfc346ce5ad426",
+    "zevectra-api": "git+https://github.com/tryzevectradevs/zevectra-api.git#4e0fac82a25bc660a4131c031a02e7a550b2a30d"
   }
 }
